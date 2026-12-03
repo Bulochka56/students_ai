@@ -44,3 +44,6 @@ backend/storage/
 
 # Личные данные (ФИО и т. п.)
 shared/chat_context.md
+
+# Методичка вуза (авторские права)
+thesis/*.pdf

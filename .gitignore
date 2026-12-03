@@ -41,3 +41,6 @@ CLAUDE.md
 
 # Загруженные пользователями фото на бэкенде
 backend/storage/
+
+# Личные данные (ФИО и т. п.)
+shared/chat_context.md

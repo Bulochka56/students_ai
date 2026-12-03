@@ -1,0 +1,31 @@
+# Секреты
+.env
+*.key
+
+# Датасет с персональными данными: не в git
+data/dataset/
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Flutter / Android
+mobile/build/
+mobile/.dart_tool/
+*.apk
+
+# Модели и тяжёлые артефакты
+*.pt
+*.pth
+*.onnx
+*.gguf
+models/
+
+# Контекст для Claude: только локально, в репозиторий не попадает
+CLAUDE.md
